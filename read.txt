@@ -1,0 +1,13 @@
+#--- git link
+
+https://github.com/niekiran/EmbeddedGraphicsLVGL-MCU3
+
+https://github.com/niekiran/EmbeddedGraphicsLVGL-MCU3/blob/main/EmbeddedGraphics(MCU3)_slides.pdf
+
+https://github.com/niekiran/EmbeddedGraphicsLVGL-MCU3/tree/main/Documents
+
+https://github.com/niekiran/EmbeddedGraphicsLVGL-MCU3/blob/main/Documents/ili9341_reg.h
+
+https://github.com/niekiran/EmbeddedGraphicsLVGL-MCU3/tree/main/Documents
+
+https://github.com/niekiran/EmbeddedGraphicsLVGL-MCU3/blob/main/Documents/LTDC_Clock_Init_STM32F429x.c
